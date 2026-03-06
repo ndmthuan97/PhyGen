@@ -1,0 +1,6 @@
+[submodule "PhyGen_BE"]
+	path = PhyGen_BE
+	url = https://github.com/ndmthuan97/PhyGen_BE
+[submodule "PhyGen_FE"]
+	path = PhyGen_FE
+	url = https://github.com/tuyenhttt/PhyGen_FE.git
